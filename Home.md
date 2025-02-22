@@ -28,6 +28,10 @@ Se separa un 20% de los datos para realizar las pruebas.
 
 ## Sección 3 Modelado y evaluación
 
+1. Modelo de Regresión Logística (Frank Worman García Eslava)
+2. Modelo K-Means (Carlos Enrique Peñuela Mejia)
+3. Modelo Naïve Bayes (Juan Pablo Baldion Castillo)
+
 ## Sección 4 Resultados
 
 ## Sección 5 Trabajo en equipo
