@@ -56,8 +56,39 @@ Sin embargo, cuando le pasamos los datos de test, los cuales son completamente n
  
 
 ## Sección 4 Resultados
+Se evaluaron tres enfoques de aprendizaje automático para la detección de noticias falsas: Regresión Logística, K-Means y Naïve Bayes. Cada uno de estos modelos presenta características y limitaciones que influyeron en su desempeño.
+
+Regresión Logística: se destacó como el modelo más eficiente para la tarea, con una precisión del 92% y un recall del 8% en la fase de prueba. Su buen desempeño se debe a su capacidad para modelar relaciones lineales entre las características extraídas de los textos y la etiqueta de clasificación. Sin embargo, la reducción en su precisión en comparación con el conjunto de entrenamiento (76%) sugiere la presencia de sobreajuste, lo que indica que el modelo ajustó demasiado bien a los datos de entrenamiento y perdió generalización sobre datos nuevos. A pesar de esto, el alto valor de recall lo convierte en una opción óptima para la detección de noticias falsas, ya que minimiza los falsos negativos y permite identificar la mayoría de las noticias falsas, contribuyendo a la misión de la organización de combatir la desinformación.
+
+Naïve Bayes: mostró un desempeño intermedio, con una precisión de 90% y un F1-score de 90% en la fase de prueba. Si bien este modelo probabilístico es eficaz en escenarios donde la independencia entre características es una suposición razonable. Además, la presencia de ambigüedades y términos con múltiples significados puede afectar la calidad de las predicciones. No obstante, su rápido tiempo de entrenamiento y su relativa robustez lo convierten en una opción viable cuando se requieren soluciones computacionalmente eficientes.
+
+K-Means: al ser un modelo de aprendizaje no supervisado, no logró un desempeño satisfactorio para la tarea de clasificación de noticias falsas. Con una precisión de apenas 34% y un recall de 0.018% en la fase de prueba, sus resultados indican que los datos no forman grupos bien diferenciados en el espacio vectorial utilizado para el clustering. Esto es esperable, ya que el análisis de texto en entornos no supervisados suele requerir técnicas avanzadas de reducción de dimensionalidad o embeddings semánticos que preserven mejor la estructura de los datos. Dado su bajo rendimiento, este modelo no resulta adecuado para la detección de noticias falsas en el contexto del proyecto.
+
+A partir de los resultados obtenidos, se concluye que la regresión logística es el modelo más adecuado para la tarea de clasificación de noticias falsas debido a su alto recall y precisión, lo que garantiza la detección efectiva de contenido potencialmente engañoso. Esto permite a la organización implementar estrategias de mitigación de desinformación con una base sólida en modelos analíticos.
+
+
+
+### Identificación de palabras clave en noticias falsas
+Para comprender mejor los patrones lingüísticos que caracterizan las noticias falsas, se realizó un análisis de frecuencia de términos en los textos clasificados como falsos. Algunas de las palabras más recurrentes incluyen:
+
+a. Palabras sensacionalistas: "urgente", "exclusivo", "impactante", "revelador", "descubierto".
+b. Términos que apelan a la emocionalidad y el miedo: "alarmante", "peligro", "conspiración", "crisis", "amenaza".
+
+2. Justificación de la importancia de este análisis para la organización
+Este análisis es fundamental para la organización por las siguientes razones:
+
+Optimización del modelo de detección de noticias falsas:
+
+a. La identificación de términos característicos permite mejorar la selección de características utilizadas en los modelos de aprendizaje automático.
+
+b. Desarrollo de estrategias preventivas contra la desinformación:
+
+c. Conociendo los patrones lingüísticos de las noticias falsas, la organización puede desarrollar filtros automáticos para identificar contenido sospechoso en tiempo real.
+Se pueden implementar alertas tempranas para advertir a los lectores cuando un artículo contenga una alta densidad de términos sospechosos.
 
 ## Sección 5 Trabajo en equipo
+
+## Video del proyecto: https://www.youtube.com/watch?v=CHYbJaYDCEk
 
 ### Roles y Puntos
 - Frank Worman Garcia Eslava – Líder del Proyecto - 34
