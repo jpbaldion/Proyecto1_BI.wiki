@@ -88,9 +88,9 @@ Se pueden implementar alertas tempranas para advertir a los lectores cuando un a
 
 ## Sección 5 Trabajo en equipo
 
-## Video del proyecto: https://www.youtube.com/watch?v=CHYbJaYDCEk
-
 ### Roles y Puntos
 - Frank Worman Garcia Eslava – Líder del Proyecto - 34
 - Carlos Enrique Peñuela Mejia – Líder de Analítica - 33
 - Juan Pablo Baldion Castillo – Líder de Datos - 33
+
+## Video del proyecto: https://www.youtube.com/watch?v=CHYbJaYDCEk
