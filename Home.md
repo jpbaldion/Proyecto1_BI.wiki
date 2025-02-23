@@ -89,8 +89,26 @@ Se pueden implementar alertas tempranas para advertir a los lectores cuando un a
 ## Sección 5 Trabajo en equipo
 
 ### Roles y Puntos
-- Frank Worman Garcia Eslava – Líder del Proyecto - 34
+- 
 - Carlos Enrique Peñuela Mejia – Líder de Analítica - 33
 - Juan Pablo Baldion Castillo – Líder de Datos - 33
+
+#### Frank Worman Garcia Eslava – Líder del Proyecto - 34 Puntos
+**Tareas**
+- Entendimiento de los datos
+- Limpieza de los datos
+- Implementación de algoritmo de regresión logística
+
+#### Carlos Enrique Peñuela Mejia – Líder de Analítica - 33 Puntos
+**Tareas**
+- Análisis de resultados
+- Video de presentación
+- Implementación del algoritmo de K-means
+
+#### Juan Pablo Baldion Castillo – Líder de Datos - 33 Puntos
+ **Tareas**
+- Preparación de los datos y vectorización de los datos
+- Redacción del CanvasML
+- Implementación del algoritmo Naive Bayes
 
 ## Video del proyecto: https://www.youtube.com/watch?v=CHYbJaYDCEk
