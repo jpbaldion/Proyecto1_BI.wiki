@@ -31,6 +31,22 @@ Se separa un 20% de los datos para realizar las pruebas.
 1. Modelo de Regresión Logística (Frank Worman García Eslava)
 2. Modelo K-Means (Carlos Enrique Peñuela Mejia)
 3. Modelo Naïve Bayes (Juan Pablo Baldion Castillo)
+Algoritmo de aprendizaje automático supervisado basado en el teorema de Bayes ampliamente utilizado para la clasificación de datos. Es un algoritmo probabilístico el cual calcula la probabilidad de que una instancia pertenezca a una clase. No requiere necesariamente una cantidad amplia de datos. Es un algoritmo que se utiliza bastante para la clasifición de textos. Fuente: https://arxiv.org/pdf/2102.04458
+
+Dado que el conjunto de datos no están balanceados se intenta realizar una compensación ajustando el class_prior a un valor de [0.5, 0,5] ya que esto evita que el modelo favorezca automáticamente la categoría con más muestra y, por ende, mejora la detección de la categoría minoritaria. Así mismo se reduce el alpha a un 0,1 con el objetivo de suavizar el Laplace para obtener un modelo más estable y mejore la detección de patrones en la clase minoritaria.
+
+Si analizamos los resultados del modelo entrenado evaluando los datos que se utilizaron para entrenarlo se obtiene las siguientes conclusiones: 
+- El modelo alcanza una exactitud cercana al 90% en los datos de entrenamiento.
+- Presenta un recall para Fake de ~81.8%: todavía hay un porcentaje de noticias Fake que se clasifican como Real (3,491).
+- El recall para Real es muy alto (~95.6%), indicando que la mayoría de las noticias Real se clasifican correctamente.
+- Los puntajes F1 son bastante sólidos, especialmente para Real (91.5%).
+En conjunto, estos números sugieren que el modelo se desempeña bien en entrenamiento, con un ligero sesgo a confundir algunas noticias Fake como Real (FN para Fake).
+
+Sin embargo, cuando le pasamos los datos de test, los cuales son completamente nuevos para el modelo encontramos que el rendimiento baja: 
+- La exactitud baja al 70.2%, marcando una caída notable de casi 20 puntos porcentuales respecto al entrenamiento (90%).
+- El recall para Fake (54.4%) se reduce drásticamente; casi la mitad de las noticias Fake (2,148) se clasifican erróneamente como Real.
+- Para la clase Real, el recall (81.4%) y la precisión (71.8%) son mejores que para Fake, pero también por debajo de los valores en entrenamiento.
+ 
 
 ## Sección 4 Resultados
 
