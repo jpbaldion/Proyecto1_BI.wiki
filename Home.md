@@ -88,11 +88,6 @@ Se pueden implementar alertas tempranas para advertir a los lectores cuando un a
 
 ## Sección 5 Trabajo en equipo
 
-### Roles y Puntos
-- 
-- Carlos Enrique Peñuela Mejia – Líder de Analítica - 33
-- Juan Pablo Baldion Castillo – Líder de Datos - 33
-
 #### Frank Worman Garcia Eslava – Líder del Proyecto - 34 Puntos
 **Tareas**
 - Entendimiento de los datos
